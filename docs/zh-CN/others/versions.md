@@ -1,5 +1,17 @@
 # 版本记录
 
+## v0.1.17 (13/10/2026)
+
+Github: [5b9fcc1...420d6ef](https://github.com/mosona-labs/mosona-manager/compare/5b9fcc1f7f5df04be20a26205d36aef5e84138a1...420d6ef09d77f49e024c9a130e52f58cac5f85f4)
+
+#### 新功能
+
+1. 为 Linux 服务器提供 SSH 登录告警：新增 `ssh_login` 告警项，现已支持所有服务器模式。
+
+#### 修复
+
+1. SSH 状态采集时按 `/proc/net` 文件分别统计 TCP/UDP 连接数：此前的单遍统计把 IPv6 文件的表头行也计入，导致带 IPv6 协议栈的主机上两项总数各多计一；缺失 `tcp6`/`udp6` 文件的主机现在也能正确处理。
+
 ## v0.1.16 (04/09/2026)
 
 Github: [3ef7752...5b9fcc1](https://github.com/mosona-labs/mosona-manager/compare/3ef7752d57e1a30d33343784ebaa2d74deff18d2...5b9fcc1f7f5df04be20a26205d36aef5e84138a1)

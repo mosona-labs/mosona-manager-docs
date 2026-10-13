@@ -1,5 +1,17 @@
 # Versions
 
+## v0.1.17 (13/10/2026)
+
+Github: [5b9fcc1...420d6ef](https://github.com/mosona-labs/mosona-manager/compare/5b9fcc1f7f5df04be20a26205d36aef5e84138a1...420d6ef09d77f49e024c9a130e52f58cac5f85f4)
+
+#### New Features
+
+1. SSH login alerts for Linux servers, via the new `ssh_login` alert item, now available in every server mode.
+
+#### Fix
+
+1. Count TCP/UDP connections per `/proc/net` file during SSH status collection: the previous single-pass count included the IPv6 file's header line, inflating both totals by one on hosts with an IPv6 stack; hosts without `tcp6`/`udp6` files are now handled cleanly as well.
+
 ## v0.1.16 (04/09/2026)
 
 Github: [3ef7752...5b9fcc1](https://github.com/mosona-labs/mosona-manager/compare/3ef7752d57e1a30d33343784ebaa2d74deff18d2...5b9fcc1f7f5df04be20a26205d36aef5e84138a1)
