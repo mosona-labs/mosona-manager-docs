@@ -16,3 +16,5 @@ Mosona Manager 是一款面向團隊／個人的項目管理、伺服器監察�
 - [快速開始](./quickstart.md) — 安裝與首次部署（Docker Compose）
 - [手動部署](./manual-deploy.md) — 自行運行 Hub 二進位檔
 - [設定指南](./settings-guide.md) — 管理後台設定說明
+- [Automation API](./api/automation-api.md) — API Key、權限作用域與完整自動化 API 參考
+- [AI Agent Skill](./api/agent-skill.md) — 官方 Agent Skill 與零依賴 CLI（`mosona-manager-skill`）

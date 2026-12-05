@@ -16,3 +16,5 @@ Mosona Manager is a team-oriented / personal project management server monitor a
 - [Quickstart](./quickstart.md) — installation and first deployment (Docker Compose)
 - [Manual deployment](./manual-deploy.md) — run the Hub binary yourself
 - [Settings Guide](./settings-guide.md) — admin settings reference
+- [Automation API](./api/automation-api.md) — API keys, scopes, and full Automation API reference
+- [AI Agent Skill](./api/agent-skill.md) — official agent skill and CLI (`mosona-manager-skill`)

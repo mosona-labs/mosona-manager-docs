@@ -96,6 +96,7 @@
         "navSections": {
           "Introduction": "Introduction",
           "Settings": "Settings",
+          "API & Automation": "API & Automation",
           "Others": "Others",
           "More": "More",
           "Docs": "Docs"
@@ -195,6 +196,7 @@
         "navSections": {
           "Introduction": "入门",
           "Settings": "设置",
+          "API & Automation": "API 与自动化",
           "Others": "其他",
           "More": "更多",
           "Docs": "文档"
@@ -294,6 +296,7 @@
         "navSections": {
           "Introduction": "入門",
           "Settings": "設定",
+          "API & Automation": "API 與自動化",
           "Others": "其他",
           "More": "更多",
           "Docs": "文件"
